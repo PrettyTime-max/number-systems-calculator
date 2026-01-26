@@ -4,7 +4,7 @@ using System.Runtime.InteropServices;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 public class memu
 {
-    public static string Input_memu(string dept)
+    public static string InputMemu(string dept)
     {
         string finish = null;
         if (dept == "1") // перевод
@@ -141,7 +141,7 @@ public class program
         string test = "1234567";
         while (test.Contains(dept) && !string.IsNullOrEmpty(dept) && dept.Length == 1 && dept!="")
         {
-            memu.Input_memu(dept);            
+            memu.InputMemu(dept);            
             Console.WriteLine("что еще хотите сделать?\n введите 0, если хотите закончить");
             dept = Console.ReadLine();
         }
