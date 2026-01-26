@@ -11,7 +11,7 @@ public class other
                 (firstNum, secondNum) = (secondNum, firstNum);
                 (firstSysNumeration, secondSysNumeration) = (secondSysNumeration, firstSysNumeration);
             }
-            secondNum=desing.Convert_System_Numeration(secondNum, secondSysNumeration, firstSysNumeration);
+            secondNum=desing.ConvertSystemNumeration(secondNum, secondSysNumeration, firstSysNumeration);
             secondSysNumeration = firstSysNumeration;
             
         }

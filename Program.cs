@@ -23,7 +23,7 @@ public class memu
             other.CompareTheSystemNumerationWithNumber(number, num);
             Console.WriteLine("введите систему счисления для результата  от 2 до 35 (включая)");
             numend = Console.ReadLine();
-            finish = desing.Convert_System_Numeration(number, num, numend);
+            finish = desing.ConvertSystemNumeration(number, num, numend);
         }
         if (dept == "2") // сложение
         {

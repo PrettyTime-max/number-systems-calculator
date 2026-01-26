@@ -7,8 +7,8 @@
         bool minus = false;
         Console.WriteLine("диапазон от -2^(byte*n) + 1  до 2^(byte*n) - 1");
         Console.WriteLine("Перевод в двоичную систему счисления");
-        if (number[0]=='-') { minus = true; number = desing.Convert_System_Numeration(number[1..number.Length], systemNumeration, "2"); }
-        else { number = desing.Convert_System_Numeration(number, systemNumeration, "2"); }
+        if (number[0]=='-') { minus = true; number = desing.ConvertSystemNumeration(number[1..number.Length], systemNumeration, "2"); }
+        else { number = desing.ConvertSystemNumeration(number, systemNumeration, "2"); }
         number = otherForStraightCodeNumber.GoToBite(number);
         Console.WriteLine($"Дополнение до байта - {number}");
         if (number[0] == '1') { Console.WriteLine("Так как у нас нет бита для знака, дополняем до следующего байта"); number = otherForStraightCodeNumber.AddTheMinus(otherForStraightCodeNumber.GoToBite("0" + number), minus); Console.WriteLine($"Учитываем знак, итог - {number}"); }
